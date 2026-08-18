@@ -360,14 +360,39 @@
         <!-- Continuous Flowing Portrait Track (Hover to pause) -->
         <!-- Campaign screenshot cards — 58 images -->
 <!-- Files live in /images/  (public/images/ for Next.js & Vite) -->
-<div class="flex items-start gap-4 sm:gap-6 overflow-x-auto pb-4 scrollbar-hide">
+        <!-- Campaign screenshot marquee — 58 images, duplicated for seamless loop -->
+<style>
+  @keyframes marquee-left {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  .marquee-track {
+    animation: marquee-left 200s linear infinite;
+    will-change: transform;
+  }
+  .marquee-viewport:hover .marquee-track { animation-play-state: paused; }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-track { animation: none; }
+    .marquee-viewport { overflow-x: auto; }
+  }
+</style>
+
+<div class="marquee-viewport relative overflow-hidden">
+  <!-- edge fades (optional) -->
+  <div class="pointer-events-none absolute inset-y-0 left-0 w-16 z-10 bg-gradient-to-r from-slate-950 to-transparent"></div>
+  <div class="pointer-events-none absolute inset-y-0 right-0 w-16 z-10 bg-gradient-to-l from-slate-950 to-transparent"></div>
+
+  <div class="marquee-track flex items-start gap-4 sm:gap-6 w-max pb-4">
+
+    <!-- ===== SET A ===== -->
+
           <!-- Book Writing - Professional Services -->
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
             <img
               src="/images/Book Writing - Professional Services.png"
               alt="Book Writing campaign results for Professional Services client"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -375,7 +400,7 @@
               src="/images/Book Writing - Professional Services 1.png"
               alt="Book Writing campaign results for Professional Services client — example 1"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -383,7 +408,7 @@
               src="/images/Book Writing - Professional Services 2.png"
               alt="Book Writing campaign results for Professional Services client — example 2"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -391,7 +416,7 @@
               src="/images/Book Writing - Professional Services 3.png"
               alt="Book Writing campaign results for Professional Services client — example 3"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -399,7 +424,7 @@
               src="/images/Book Writing - Professional Services 4.png"
               alt="Book Writing campaign results for Professional Services client — example 4"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -407,7 +432,7 @@
               src="/images/Book Writing - Professional Services 5.png"
               alt="Book Writing campaign results for Professional Services client — example 5"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -415,7 +440,7 @@
               src="/images/Book Writing - Professional Services 6..png"
               alt="Book Writing campaign results for Professional Services client — example 6"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -423,7 +448,7 @@
               src="/images/Book Writing - Professional Services 7..png"
               alt="Book Writing campaign results for Professional Services client — example 7"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -431,7 +456,7 @@
               src="/images/Book Writing - Professional Services 8..png"
               alt="Book Writing campaign results for Professional Services client — example 8"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -439,7 +464,7 @@
               src="/images/Book Writing - Professional Services 9..png"
               alt="Book Writing campaign results for Professional Services client — example 9"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
 
@@ -449,7 +474,7 @@
               src="/images/Export - Organics.png"
               alt="Export campaign results for Organics client"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -457,7 +482,7 @@
               src="/images/Export - Organics 1.png"
               alt="Export campaign results for Organics client — example 1"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -465,7 +490,7 @@
               src="/images/Export - Organics 2.png"
               alt="Export campaign results for Organics client — example 2"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -473,7 +498,7 @@
               src="/images/Export - Organics 3.png"
               alt="Export campaign results for Organics client — example 3"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -481,7 +506,7 @@
               src="/images/Export - Organics 4.png"
               alt="Export campaign results for Organics client — example 4"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
 
@@ -491,7 +516,7 @@
               src="/images/M&amp;A - Financial Services.png"
               alt="M&amp;A campaign results for Financial Services client"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -499,7 +524,7 @@
               src="/images/M&amp;A - Financial Services 1.png"
               alt="M&amp;A campaign results for Financial Services client — example 1"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -507,7 +532,7 @@
               src="/images/M&amp;A - Financial Services 3.png"
               alt="M&amp;A campaign results for Financial Services client — example 3"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
 
@@ -517,7 +542,7 @@
               src="/images/Nutraceutical - Manufacturig.png"
               alt="Nutraceutical campaign results for Manufacturig client"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -525,7 +550,7 @@
               src="/images/Nutraceutical - Manufacturig 1.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 1"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -533,7 +558,7 @@
               src="/images/Nutraceutical - Manufacturig 2.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 2"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -541,7 +566,7 @@
               src="/images/Nutraceutical - Manufacturig 3.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 3"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -549,7 +574,7 @@
               src="/images/Nutraceutical - Manufacturig 4.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 4"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -557,7 +582,7 @@
               src="/images/Nutraceutical - Manufacturig 5.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 5"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -565,7 +590,7 @@
               src="/images/Nutraceutical - Manufacturig 6.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 6"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -573,7 +598,7 @@
               src="/images/Nutraceutical - Manufacturig 7.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 7"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -581,7 +606,7 @@
               src="/images/Nutraceutical - Manufacturig 8.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 8"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -589,7 +614,7 @@
               src="/images/Nutraceutical - Manufacturig 9.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 9"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -597,7 +622,7 @@
               src="/images/Nutraceutical - Manufacturig 10.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 10"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -605,7 +630,7 @@
               src="/images/Nutraceutical - Manufacturig 11.png"
               alt="Nutraceutical campaign results for Manufacturig client — example 11"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
 
@@ -615,7 +640,7 @@
               src="/images/Photo-Video - Professional Services.png"
               alt="Photo-Video campaign results for Professional Services client"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -623,7 +648,7 @@
               src="/images/Photo-Video - Professional Services 1.png"
               alt="Photo-Video campaign results for Professional Services client — example 1"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -631,7 +656,7 @@
               src="/images/Photo-Video - Professional Services 2.png"
               alt="Photo-Video campaign results for Professional Services client — example 2"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -639,7 +664,7 @@
               src="/images/Photo-Video - Professional Services 3.png"
               alt="Photo-Video campaign results for Professional Services client — example 3"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -647,7 +672,7 @@
               src="/images/Photo-Video - Professional Services 4.png"
               alt="Photo-Video campaign results for Professional Services client — example 4"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -655,7 +680,7 @@
               src="/images/Photo-Video - Professional Services 5.png"
               alt="Photo-Video campaign results for Professional Services client — example 5"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -663,7 +688,7 @@
               src="/images/Photo-Video - Professional Services 6.png"
               alt="Photo-Video campaign results for Professional Services client — example 6"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -671,7 +696,7 @@
               src="/images/Photo-Video - Professional Services 7.png"
               alt="Photo-Video campaign results for Professional Services client — example 7"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -679,7 +704,7 @@
               src="/images/Photo-Video - Professional Services 8.png"
               alt="Photo-Video campaign results for Professional Services client — example 8"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -687,7 +712,7 @@
               src="/images/Photo-Video - Professional Services 9.png"
               alt="Photo-Video campaign results for Professional Services client — example 9"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
 
@@ -697,7 +722,7 @@
               src="/images/Tech Product - Tech Services.png"
               alt="Tech Product campaign results for Tech Services client"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -705,7 +730,7 @@
               src="/images/Tech Product - Tech Services 1.png"
               alt="Tech Product campaign results for Tech Services client — example 1"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -713,7 +738,7 @@
               src="/images/Tech Product - Tech Services 2.png"
               alt="Tech Product campaign results for Tech Services client — example 2"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -721,7 +746,7 @@
               src="/images/Tech Product - Tech Services 3.png"
               alt="Tech Product campaign results for Tech Services client — example 3"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -729,7 +754,7 @@
               src="/images/Tech Product - Tech Services 4.png"
               alt="Tech Product campaign results for Tech Services client — example 4"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -737,7 +762,7 @@
               src="/images/Tech Product - Tech Services 5.png"
               alt="Tech Product campaign results for Tech Services client — example 5"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -745,7 +770,7 @@
               src="/images/Tech Product - Tech Services 6.png"
               alt="Tech Product campaign results for Tech Services client — example 6"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -753,7 +778,7 @@
               src="/images/Tech Product - Tech Services 7.png"
               alt="Tech Product campaign results for Tech Services client — example 7"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -761,7 +786,7 @@
               src="/images/Tech Product - Tech Services 8.png"
               alt="Tech Product campaign results for Tech Services client — example 8"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -769,7 +794,7 @@
               src="/images/Tech Product - Tech Services 9.png"
               alt="Tech Product campaign results for Tech Services client — example 9"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -777,7 +802,7 @@
               src="/images/Tech Product - Tech Services 10.png"
               alt="Tech Product campaign results for Tech Services client — example 10"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
 
@@ -787,7 +812,7 @@
               src="/images/Techwear - Corporate B2B.png"
               alt="Techwear campaign results for Corporate B2B client"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -795,7 +820,7 @@
               src="/images/Techwear - Corporate B2B 1.png"
               alt="Techwear campaign results for Corporate B2B client — example 1"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -803,7 +828,7 @@
               src="/images/Techwear - Corporate B2B 2.png"
               alt="Techwear campaign results for Corporate B2B client — example 2"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -811,7 +836,7 @@
               src="/images/Techwear - Corporate B2B 3.png"
               alt="Techwear campaign results for Corporate B2B client — example 3"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -819,7 +844,7 @@
               src="/images/Techwear - Corporate B2B 4.png"
               alt="Techwear campaign results for Corporate B2B client — example 4"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -827,7 +852,7 @@
               src="/images/Techwear - Corporate B2B 5.png"
               alt="Techwear campaign results for Corporate B2B client — example 5"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
           <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
@@ -835,11 +860,492 @@
               src="/images/Techwear - Corporate B2B 6.png"
               alt="Techwear campaign results for Corporate B2B client — example 6"
               class="h-full w-auto object-contain rounded-2xl"
-              loading="lazy"
+              loading="eager" decoding="async"
             />
           </div>
-</div>
 
+    <!-- ===== SET B (exact duplicate — required for the seamless loop) ===== -->
+
+          <!-- dup: Book Writing - Professional Services -->
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services.png"
+              alt="Book Writing campaign results for Professional Services client"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 1.png"
+              alt="Book Writing campaign results for Professional Services client — example 1"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 2.png"
+              alt="Book Writing campaign results for Professional Services client — example 2"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 3.png"
+              alt="Book Writing campaign results for Professional Services client — example 3"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 4.png"
+              alt="Book Writing campaign results for Professional Services client — example 4"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 5.png"
+              alt="Book Writing campaign results for Professional Services client — example 5"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 6..png"
+              alt="Book Writing campaign results for Professional Services client — example 6"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 7..png"
+              alt="Book Writing campaign results for Professional Services client — example 7"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 8..png"
+              alt="Book Writing campaign results for Professional Services client — example 8"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Book Writing - Professional Services 9..png"
+              alt="Book Writing campaign results for Professional Services client — example 9"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+
+          <!-- dup: Export - Organics -->
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Export - Organics.png"
+              alt="Export campaign results for Organics client"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Export - Organics 1.png"
+              alt="Export campaign results for Organics client — example 1"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Export - Organics 2.png"
+              alt="Export campaign results for Organics client — example 2"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Export - Organics 3.png"
+              alt="Export campaign results for Organics client — example 3"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Export - Organics 4.png"
+              alt="Export campaign results for Organics client — example 4"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+
+          <!-- dup: M&A - Financial Services -->
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/M&amp;A - Financial Services.png"
+              alt="M&amp;A campaign results for Financial Services client"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/M&amp;A - Financial Services 1.png"
+              alt="M&amp;A campaign results for Financial Services client — example 1"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/M&amp;A - Financial Services 3.png"
+              alt="M&amp;A campaign results for Financial Services client — example 3"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+
+          <!-- dup: Nutraceutical - Manufacturig -->
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig.png"
+              alt="Nutraceutical campaign results for Manufacturig client"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 1.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 1"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 2.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 2"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 3.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 3"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 4.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 4"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 5.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 5"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 6.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 6"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 7.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 7"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 8.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 8"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 9.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 9"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 10.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 10"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Nutraceutical - Manufacturig 11.png"
+              alt="Nutraceutical campaign results for Manufacturig client — example 11"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+
+          <!-- dup: Photo-Video - Professional Services -->
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services.png"
+              alt="Photo-Video campaign results for Professional Services client"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 1.png"
+              alt="Photo-Video campaign results for Professional Services client — example 1"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 2.png"
+              alt="Photo-Video campaign results for Professional Services client — example 2"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 3.png"
+              alt="Photo-Video campaign results for Professional Services client — example 3"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 4.png"
+              alt="Photo-Video campaign results for Professional Services client — example 4"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 5.png"
+              alt="Photo-Video campaign results for Professional Services client — example 5"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 6.png"
+              alt="Photo-Video campaign results for Professional Services client — example 6"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 7.png"
+              alt="Photo-Video campaign results for Professional Services client — example 7"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 8.png"
+              alt="Photo-Video campaign results for Professional Services client — example 8"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Photo-Video - Professional Services 9.png"
+              alt="Photo-Video campaign results for Professional Services client — example 9"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+
+          <!-- dup: Tech Product - Tech Services -->
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services.png"
+              alt="Tech Product campaign results for Tech Services client"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 1.png"
+              alt="Tech Product campaign results for Tech Services client — example 1"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 2.png"
+              alt="Tech Product campaign results for Tech Services client — example 2"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 3.png"
+              alt="Tech Product campaign results for Tech Services client — example 3"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 4.png"
+              alt="Tech Product campaign results for Tech Services client — example 4"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 5.png"
+              alt="Tech Product campaign results for Tech Services client — example 5"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 6.png"
+              alt="Tech Product campaign results for Tech Services client — example 6"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 7.png"
+              alt="Tech Product campaign results for Tech Services client — example 7"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 8.png"
+              alt="Tech Product campaign results for Tech Services client — example 8"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 9.png"
+              alt="Tech Product campaign results for Tech Services client — example 9"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Tech Product - Tech Services 10.png"
+              alt="Tech Product campaign results for Tech Services client — example 10"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+
+          <!-- dup: Techwear - Corporate B2B -->
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Techwear - Corporate B2B.png"
+              alt="Techwear campaign results for Corporate B2B client"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Techwear - Corporate B2B 1.png"
+              alt="Techwear campaign results for Corporate B2B client — example 1"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Techwear - Corporate B2B 2.png"
+              alt="Techwear campaign results for Corporate B2B client — example 2"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Techwear - Corporate B2B 3.png"
+              alt="Techwear campaign results for Corporate B2B client — example 3"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Techwear - Corporate B2B 4.png"
+              alt="Techwear campaign results for Corporate B2B client — example 4"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Techwear - Corporate B2B 5.png"
+              alt="Techwear campaign results for Corporate B2B client — example 5"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+          <div class="h-[380px] sm:h-[450px] md:h-[490px] flex-shrink-0 bg-white rounded-2xl overflow-hidden border border-slate-800 shadow-xl hover:border-cyan-500/60 hover:shadow-cyan-500/20 transition-all duration-300">
+            <img
+              src="/images/Techwear - Corporate B2B 6.png"
+              alt="Techwear campaign results for Corporate B2B client — example 6"
+              class="h-full w-auto object-contain rounded-2xl"
+              loading="eager" decoding="async"
+            />
+          </div>
+
+  </div>
+</div>
       <!-- Quick Helper Tip -->
       <div class="flex items-center justify-center gap-2 mt-4 text-[11px] font-mono text-slate-500">
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>

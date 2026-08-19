@@ -1,0 +1,49 @@
+# Business Lead Generation Service (BLGS)
+
+> High-performance multi-channel B2B lead generation, LinkedIn DM outreach, and Cold Email infrastructure for SaaS, Technology, and Manufacturing companies.
+
+## Overview
+Business Lead Generation Service (BLGS), founded by Rohit Kumar, delivers precision outbound campaigns combining technical domain infrastructure, autonomous n8n workflows, AI research models, and human-in-the-loop sales development.
+
+## Core Services
+
+### 1. Cold Email Solutions
+- **Plan A: Bulk Reach-outs** ($400 / month | ₹35,000 INR / month)
+  - 5,000 verified decision-maker contacts per month
+  - 3 secondary domains + 20 mailboxes setup and warmed
+  - SPF, DKIM, and DMARC deliverability guard
+  - 3-step A/B tested copy sequences
+  - Stack: Instantly, Apollo.io, ZeroBounce
+  - Expected meetings: 3–5+ qualified calls per month
+
+- **Plan B: Agentic AI Precision** ($900 / month | ₹80,000 INR / month)
+  - Deep AI research, icebreakers, and dynamic value bombing
+  - Autonomous n8n enrichment pipelines and multi-source data
+  - OnPage/OffPage website and LinkedIn scraping
+  - Laser-targeted high-yield positive reply flow
+  - Expected meetings: 5–10+ qualified calls per month
+
+### 2. LinkedIn DM Solutions
+- **Plan A: LinkedIn BYOM (Bring Your Own Messaging)** ($120 / month / profile | ₹10,000 INR / month / profile)
+  - "Sales Navigator Killer" — no software subscriptions needed
+  - Self-hosted browser automation + Home IP proxy isolation
+  - 190–200 weekly connection requests per profile
+  - 30-day stale connection request auto-cleanup
+
+- **Plan B: LinkedIn Outreach Managed (Hero Offering)** ($350 / month / profile | ₹25,000 INR / month / profile)
+  - 1:1 prospect research & profile context enrichment
+  - Profile-specific value-bombing copy crafted by senior copywriters & AI
+  - Full inbox management, reply handling, and qualification
+  - Direct calendar meeting scheduling
+  - Expected meetings: 3–5+ qualified calls per profile per month
+
+## Performance & Safety Benchmarks
+- **Average ROI:** 450%–700% within 6 months
+- **Average Visibility:** 30%–45% (up to 84% achieved)
+- **Safety Standard:** 3-phase rollout (Warm-up -> Ramp-up -> Performance Mode)
+
+## Contact & Booking
+- **Website:** https://business-lead-generation-service.com/
+- **Book Strategy Session:** https://calendar.app.google/ELJnvoQX91FPTkPe7
+- **LinkedIn Page:** https://www.linkedin.com/company/business-lead-generation-service
+- **Email:** info@business-lead-generation-service.com
